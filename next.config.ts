@@ -28,6 +28,7 @@ const nextConfig: NextConfig = {
   },
   experimental: {
     agentFeedback: true,
+    agentUpgrade: "security",
   },
   devIndicators: {
     position: "bottom-right",
